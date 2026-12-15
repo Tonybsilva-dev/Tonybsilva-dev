@@ -22,13 +22,10 @@ Desenvolvo produtos digitais de ponta a ponta, com foco em arquitetura de softwa
 | **[Design System](https://design.antoniobsilva.com.br/padroes/ux-writing)** | Sistema de componentes, fundamentos visuais, acessibilidade, documentação e padrões de experiência. |
 | **Web4** | Projeto experimental de simulação multiagente, com grafo de conhecimento, LLM local, Python/FastAPI e visualização interativa WebGL. |
 
-Os produtos e o Web4 possuem código privado. Abaixo estão exemplos públicos para avaliação técnica.
+Os produtos e o Web4 possuem código privado. O projeto público abaixo está disponível para avaliação técnica.
 
 ## Código público
 
-- **[Fastify Boilerplate](https://github.com/Tonybsilva-dev/fastify-boilerplate)** — API TypeScript com arquitetura em camadas, testes automatizados, Docker e CI.
-- **[Domain-driven Design](https://github.com/Tonybsilva-dev/domain-driven-design)** — Modelagem de domínio, Clean Architecture e testes aplicados a uma API de fórum.
-- **[Brand System](https://github.com/Antonio-B-Silva/brand)** — Identidade visual, biblioteca SVG e geração de ícones para React.
 - **[Surface UI](https://github.com/Tonybsilva-dev/Surface-UI)** — Estudo de design system com React, Storybook e monorepo.
 
 ## Engenharia e tecnologias
